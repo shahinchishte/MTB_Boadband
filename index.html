@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTB Broadband - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.webp" alt="MTB Broadband Logo" style="height: 90px; width: auto;">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#" class="active" data-i18n="navHome">Home</a></li>
+                <li><a href="services.html" data-i18n="navServices">Services</a></li>
+                <li><a href="packages.html" data-i18n="navPackages">Packages</a></li>
+                <li><a href="sme.html" data-i18n="navSME">SME</a></li>
+                <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="btn-selfcare" data-i18n="contactUs">Self Care</a>
+            <button class="lang-toggle" id="langToggle" aria-label="Toggle language">EN/BN</button>
+            <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-text">
+                    <div class="badge"><span class="star-box">⭐</span> Best near you</div>
+                    <h1 data-i18n="heroTitle">Fast and Stable Broadband</h1>
+                    <p class="lead" data-i18n="heroDesc">Easy setup, machine-like support, and wide coverage everywhere. Enjoy fast and stable broadband.</p>
+                    <a href="packages.html" class="btn-secondary" data-i18n="heroViewPackages">View Packages</a>
+                </div>
+                <div class="hero-art">
+                    <svg width="600" height="420" viewBox="0 0 600 420" fill="none">
+                        <rect width="600" height="420" fill="#f58320"/>
+                        <path d="M600 0L200 420H600Z" fill="#4f46e5"/>
+                        <path d="M600 0C450 50,380 180,350 420H600V0Z" fill="#fff" opacity="0.95"/>
+                        <circle cx="400" cy="180" r="60" fill="#4f46e5" opacity="0.85"/>
+                        <text x="400" y="200" text-anchor="middle" fill="#fff" font-size="28" font-weight="bold" font-family="Inter">MTB</text>
+                        <text x="400" y="230" text-anchor="middle" fill="#f58220" font-size="16" font-weight="bold" font-family="Inter">Broadband</text>
+                        <path d="M50 350 Q150 280, 300 350 T550 350" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Service overview on homepage -->
+    <section class="section soft">
+        <div class="container">
+            <div class="section-head">
+                <span class="kicker">Services</span>
+                <h2 data-i18n="servicesTitle">Our Services</h2>
+                <p data-i18n="servicesDesc">Complete internet solutions</p>
+            </div>
+            <div class="cards">
+                <div class="card">
+                    <div class="icon">📡</div>
+                    <h3 data-i18n="svcFTTH">FTTH Fiber</h3>
+                    <p data-i18n="svcFTTHDesc">Fiber internet directly to your home via optical fiber line</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🛡️</div>
+                    <h3 data-i18n="serviceUptime">99.9% Uptime</h3>
+                    <p data-i18n="serviceUptimeDesc">Safe and reliable connection</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🎯</div>
+                    <h3 data-i18n="serviceSupport">24/7 Support</h3>
+                    <p data-i18n="serviceSupportDesc">24/7 support in Bengali and English</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🚀</div>
+                    <h3 data-i18n="serviceSpeeds">High Speed</h3>
+                    <p data-i18n="serviceSpeedsDesc">Speed from 10 Mbps to 1 Gigabit</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages preview -->
+    <section class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="kicker">Packages</span>
+                <h2 data-i18n="packagesTitle">Internet Packages</h2>
+                <p data-i18n="packagesDesc">Choose the right package for you</p>
+            </div>
+            <div class="pkg-grid">
+                <div class="pkg">
+                    <h3 data-i18n="pkgBasic">Basic</h3>
+                    <div class="speed">10<span>Mbps</span></div>
+                    <div class="price">৳ 799<span>/month</span></div>
+                    <ul>
+                        <li data-i18n="feature10Mbps">10 Mbps speed</li>
+                        <li data-i18n="featureUnlimited">Unlimited data</li>
+                        <li data-i18n="featureFreeModem">Free modem</li>
+                        <li data-i18n="featureSupport">24/7 support</li>
+                    </ul>
+                    <a href="packages.html" class="btn-blue" data-i18n="packageSelect">Choose</a>
+                </div>
+                <div class="pkg popular">
+                    <div class="pop-tag">Popular</div>
+                    <h3 data-i18n="pkgStandard">Standard</h3>
+                    <div class="speed">50<span>Mbps</span></div>
+                    <div class="price">৳ 1,499<span>/month</span></div>
+                    <ul>
+                        <li data-i18n="featureUnlimited2">Unlimited data</li>
+                        <li data-i18n="featureFiber2">Fiber connection</li>
+                        <li data-i18n="featureWiFi">WiFi router included</li>
+                        <li data-i18n="featurePriority">Priority support</li>
+                    </ul>
+                    <a href="packages.html" class="btn-blue" data-i18n="packageSelect">Choose</a>
+                </div>
+                <div class="pkg">
+                    <h3 data-i18n="pkgPremium">Premium</h3>
+                    <div class="speed">100<span>Mbps</span></div>
+                    <div class="price">৳ 2,499<span>/month</span></div>
+                    <ul>
+                        <li data-i18n="featureUnlimited3">Unlimited data</li>
+                        <li data-i18n="featureGaming">Gaming optimized</li>
+                        <li data-i18n="featureDedicated">Dedicated IP</li>
+                        <li data-i18n="featureInstallation">Free installation</li>
+                    </ul>
+                    <a href="packages.html" class="btn-orange" data-i18n="packageSelect">Choose</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section soft">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <span class="kicker" style="color:var(--orange);font-weight:800;font-size:13px;letter-spacing:2px;text-transform:uppercase">About Us</span>
+                    <h2 data-i18n="aboutTitle">Serving since 2006</h2>
+                    <p data-i18n="aboutDesc">MTB Broadband is Bangladesh's leading internet service provider. Our mission is to bring affordable, fast and stable internet to every Bangladeshi household.</p>
+                    <p data-i18n="aboutMission">Our 50+ professional technical team in Bangladesh is committed to solving your internet problems.</p>
+                    <div class="mini-stats">
+                        <div class="box"><div class="n" data-i18n="statCustomers">450+</div><div class="l" data-i18n="statBusiness">business customers</div></div>
+                        <div class="box"><div class="n" data-i18n="statYears">10+</div><div class="l" data-i18n="statYears">years of experience</div></div>
+                        <div class="box"><div class="n" data-i18n="stat999">99.9%</div><div class="l" data-i18n="statUptime">uptime guarantee</div></div>
+                    </div>
+                </div>
+                <div class="about-art">
+                    <svg width="500" height="350" viewBox="0 0 500 350" fill="none">
+                        <rect width="500" height="350" rx="15" fill="#4f46e5"/>
+                        <circle cx="250" cy="150" r="100" fill="#f58220"/>
+                        <line x1="150" y1="50" x2="350" y2="250" stroke="#fff" stroke-width="3"/>
+                        <line x1="150" y1="250" x2="350" y2="50" stroke="#ffffff" stroke-width="3"/>
+                        <text x="250" y="165" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">MTB</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coverage -->
+    <section class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="kicker">Coverage Area</span>
+                <h2 data-i18n="coverageTitle">Coverage Area</h2>
+                <p data-i18n="coverageDesc">Wide coverage across Bangladesh</p>
+            </div>
+            <div class="districts">
+                <span class="on">Barguna</span>
+                <span class="on">Barisal</span>
+                <span class="on">Bhola</span>
+                <span class="on">Jhalokati</span>
+                <span class="on">Patuakhali</span>
+                <span class="on">Pirojpur</span>
+                <span class="soon">Dhaka - Coming soon</span>
+                <span class="soon">Chittagong - Coming soon</span>
+                <span class="soon">Khulna - Coming soon</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section soft">
+        <div class="container">
+            <div class="section-head">
+                <span class="kicker">Testimonials</span>
+                <h2 data-i18n="testimonialsTitle">What our customers say</p>
+                <p data-i18n="testimonialsDesc">Our customers say</p>
+            </div>
+            <div class="t-grid">
+                <div class="t-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p data-i18n="testimonial1">"MTB Broadband completely changed my internet experience. Amazing speed and very helpful support team."</p>
+                    <div class="client-info">
+                        <div class="client-name" data-i18n="clientAmin">Amin Hasan</div>
+                        <div class="client-role" data-i18n="clientBusiness">Businessman</div>
+                    </div>
+                </div>
+                <div class="t-card">
+                    <div class="stars">★★★★★</div>
+                    <p data-i18n="testimonial2">"24/7 support is amazing. Got good speed even in the village. Highly recommend MTB Broadband."</p>
+                    <div class="who">
+                        <div class="avatar">R</div>
+                        <div><b>Rab Nahi</b><small>Student</small></div>
+                    </div>
+                </div>
+                <div class="t-card">
+                    <div class="stars">★★★★★</div>
+                    <p data-i18n="testimonial3">"Installation process was easy. 100 Mbps speed works perfectly at the factory."</p>
+                    <div class="who">
+                        <div class="avatar">M</div>
+                        <div><b>Mahmood Islam</b><small>Factory Manager</small></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="logo">
+                        <img src="images/logo.jpg" alt="MTB Broadband Logo" style="height: 80px; width: auto; border-radius: 8px;">
+                    </a>
+                    <p style="margin-top:16px" data-i18n="footerDesc">Serving since 2006 as Bangladesh's leading broadband service provider. Fast, reliable, affordable internet solutions for homes and businesses.</p>
+                    <div class="socials"><a href="#">f</a><a href="#">in</a><a href="#">▶</a><a href="#">✕</a></div>
+                </div>
+                <div>
+                    <h4 data-i18n="footerLinks">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="footerHome">Home</a></li>
+                        <li><a href="services.html" data-i18n="footerServices">Services</a></li>
+                        <li><a href="packages.html" data-i18n="footerPackages">Packages</a></li>
+                        <li><a href="sme.html" data-i18n="footerSME">SME</a></li>
+                        <li><a href="contact.html" data-i18n="footerContact">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 data-i18n="footerInfo">Contact Info</h4>
+                    <p data-i18n="footerPhone">Phone: +880 1712 345678</p>
+                    <p data-i18n="footerEmail">Email: sales@mtbbroadband.com</p>
+                    <p data-i18n="footerAddress">Dhaka, Bangladesh</p>
+                </div>
+            </div>
+            <div class="footer-bottom" data-i18n="footerCopyright">&copy; 2026 MTB Broadband. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

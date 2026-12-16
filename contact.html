@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTB Broadband - যোগাযোগ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.webp" alt="MTB Broadband Logo" style="height: 90px; width: auto;">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">হোম</a></li>
+                <li><a href="services.html">সার্ভিসেস</a></li>
+                <li><a href="packages.html">প্যাকেজেস</a></li>
+                <li><a href="sme.html">SME</a></li>
+                <li><a href="contact.html" class="active">যোগাযোগ</a></li>
+            </ul>
+            <a href="#" class="btn-selfcare">সেলফ কেয়ার</a>
+            <button class="lang-toggle" id="langToggle" aria-label="ভাষা বদল">EN/BN</button>
+            <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <header class="page-hero rv">
+        <div class="container">
+            <div class="crumbs"><a href="index.html">হোম</a> &gt; যোগাযোগ</div>
+            <h1 class="rv">যোগাযোগ করুন</h1>
+            <p class="rv">আমাদের সেবার জন্য যোগাযোগ করুন</p>
+        </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="rv">
+                    <div class="section-head" style="margin-bottom:24px">
+                        <span class="kicker">যোগাযোগ তথ্য</span>
+                        <h2>আমাদের সাথে যোগাযোগ করুন</h2>
+                        <p>আমাদের একটি মেসেজ পাঠান। ২৪ ঘণ্টার ভেতর আমরা আপনার contacted করব।</p>
+                    </div>
+                    <div class="c-item rv">
+                        <div class="ic">📍</div>
+                        <div>
+                            <b>ঠিকানা</b>
+                            <span>১২৫, বনানী সি/এ, ঢাকা-১২১২, বাংলাদেশ</span>
+                        </div>
+                    </div>
+                    <div class="c-item rv">
+                        <div class="ic">📞</div>
+                        <div>
+                            <b>ফোন</b>
+                            <span>+880 1712 345678 (২৪/৭)</span>
+                        </div>
+                    </div>
+                    <div class="c-item rv">
+                        <div class="ic">✉️</div>
+                        <div>
+                            <b>ইমেইল</b>
+                            <span>sales@mtbbroadband.com</span>
+                        </div>
+                    </div>
+                    <div class="c-item rv">
+                        <div class="ic">🕐</div>
+                        <div>
+                            <b>সর্বদা সেবা</b>
+                            <span>শুক্রবার - বুধবার: সকাল ৯টা থেকে রাত ৮টা</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-card rv">
+                    <h3>মেসেজ পাঠান</h3>
+                    <p>আমাদের টিমের সাথে যোগাযোগ করুন।</p>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="f-group">
+                                <label>পুরো নাম</label>
+                                <input type="text" required>
+                            </div>
+                            <div class="f-group">
+                                <label>ইমেইল ঠিকানা</label>
+                                <input type="email" required>
+                            </div>
+                        </div>
+                        <div class="f-group">
+                            <label>ফোন নম্বর</label>
+                            <input type="tel" required>
+                        </div>
+                        <div class="f-group">
+                            <label>সেবার ধরন</label>
+                            <select>
+                                <option value="">বেছে নিন</option>
+                                <option>হোম ব্রোডব্যান্ড</option>
+                                <option>SME সার্ভিস</option>
+                                <option>প্যাকেজ সম্পর্কে</option>
+                                <option>অন্যান্য প্রশ্ন</option>
+                            </select>
+                        </div>
+                        <div class="f-group">
+                            <label>মেসেজ</label>
+                            <textarea required rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn-blue">মেসেজ পাঠান</button>
+                        <div class="form-ok show" style="margin-top:16px">আপনার মেসেজ গ্রহণ করা হয়েছে। ২৪ ঘণ্টার ভেতরে আমরা আপনার contacted করব।</div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="logo">
+                        <img src="images/logo.svg" alt="MTB Broadband Logo" style="height: 60px; width: auto;">
+                    </a>
+                    <p style="margin-top:16px">২০০৬ সাল থেকে বাংলাদেশের অগ্রগামী ব্রোডব্যান্ড সেবা প্রদানকারী।</p>
+                    <div class="socials"><a href="#">f</a><a href="#">in</a><a href="#">▶</a><a href="#">✕</a></div>
+                </div>
+                <div>
+                    <h4>দ্রুত লিংক</h4>
+                    <ul>
+                        <li><a href="index.html">হোম</a></li>
+                        <li><a href="services.html">সার্ভিসেস</a></li>
+                        <li><a href="packages.html">প্যাকেজেস</a></li>
+                        <li><a href="sme.html">SME</a></li>
+                        <li><a href="contact.html">যোগাযোগ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>সার্ভিসেস</h4>
+                    <ul>
+                        <li><a href="services.html">হোম ব্রোডব্যান্ড</a></li>
+                        <li><a href="sme.html">SME সমাধান</a></li>
+                        <li><a href="packages.html">প্যাকেজেস</a></li>
+                        <li><a href="contact.html">সাপোর্ট</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>যোগাযোগ</h4>
+                    <p>📍 ১২৫, বনানী সি/এ, ঢাকা-১২১২</p>
+                    <p style="margin-top:8px">📞 +880 1712 345678</p>
+                    <p style="margin-top:8px">✉️ sales@mtbbroadband.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 MTB Broadband. সর্বস্বত্ব সংরক্ষিত।</div>
+        </div>
+    </footer>
+
+    <!-- Chat bubble -->
+    <div class="chat-bubble">
+        <div class="lbl">👋 আমাদের সাথে চ্যাট করুন</div>
+        <div class="btn">💬</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

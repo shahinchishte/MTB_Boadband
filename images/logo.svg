@@ -1,0 +1,24 @@
+<svg width="400" height="100" viewBox="0 0 400 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icon -->
+  <g transform="translate(10, 10)">
+    <!-- Tower Body (Blue) -->
+    <path d="M20 65 L30 35 L40 65" stroke="#4a4ae8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M25 50 L35 50" stroke="#4a4ae8" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="30" cy="30" r="8" fill="#4a4ae8"/>
+    
+    <!-- Waves (Orange) -->
+    <path d="M12 25 C 16 10, 44 10, 48 25" stroke="#ff9933" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M18 30 C 21 20, 39 20, 42 30" stroke="#ff9933" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M10 30 C 10 20, 50 20, 50 30" stroke="#ff9933" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.5"/>
+  </g>
+
+  <!-- Typography -->
+  <text x="70" y="45" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="900" letter-spacing="-1">
+    <tspan fill="#4a4ae8">MTB</tspan>
+    <tspan fill="#ff9933" dx="10">Broadband</tspan>
+  </text>
+  
+  <text x="70" y="75" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#6c757d" letter-spacing="2" text-transform="uppercase">
+    SEAMLESS GLOBAL COMMUNICATION
+  </text>
+</svg>
