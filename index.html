@@ -1,261 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MTB Broadband - Home</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTB Broadband | Mehendigong Connected</title>
+<meta name="description" content="Fast, reliable broadband internet in Mehendigong. Home, business and corporate connectivity.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#101b4d;--blue:#2736a8;--purple:#6741c7;--cyan:#35c5ec;--gold:#ffd34e;--ink:#172044;--muted:#66708e;--soft:#f4f6ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,'Noto Sans Bengali',sans-serif;color:var(--ink);overflow-x:hidden}a{text-decoration:none;color:inherit}.wrap{max-width:1240px;margin:auto;padding:0 24px}
+.topbar{background:#171447;color:#fff;font-size:12px}.topbar .wrap{min-height:38px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.topbar a{color:#fff}
+.nav{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 5px 24px #11194a14}.nav .wrap{min-height:90px;display:flex;align-items:center;gap:24px}.brand img{width:220px;max-height:76px;object-fit:contain;display:block}.links{display:flex;align-items:center;gap:25px;margin-left:auto;font-size:14px;font-weight:700}.links a{padding:10px 0}.links a:first-child{background:linear-gradient(100deg,var(--blue),var(--purple));color:#fff;border-radius:30px;padding:10px 20px}.actions{display:flex;gap:9px;align-items:center}.pill{border:0;border-radius:30px;padding:12px 16px;color:white;background:linear-gradient(100deg,#2279dc,#3d4ac0);font-weight:700;font-size:12px}.pill.alt{background:linear-gradient(100deg,#5637b9,#7c43c7)}.lang{border:1px solid #d9dcef;background:white;border-radius:24px;padding:9px 11px;font-weight:700;cursor:pointer}.hamb{display:none;border:0;background:white;font-size:25px}
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:600px;color:#fff;background:linear-gradient(110deg,#0d1c60 0%,#253b9b 48%,#287fc4 100%);display:flex;align-items:center}.hero:before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 75% 12%,#74d7f5 0,transparent 28%),linear-gradient(180deg,#1c4a9b 0%,#163b81 56%,#087eaa 57%,#063d70 100%)}.hero:after{content:"";position:absolute;z-index:-1;left:-8%;right:-8%;height:36%;bottom:-9%;border-radius:50% 50% 0 0/30% 30% 0 0;background:linear-gradient(180deg,#36b7d3,#08799d 55%,#075174);box-shadow:0 -18px 50px #3de0fa66}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;padding:75px 0 105px}.eyebrow{display:inline-flex;padding:8px 15px;border-radius:30px;background:#ffffff20;border:1px solid #ffffff45;font-size:12px;font-weight:800;letter-spacing:1.2px}.hero h1{font-size:clamp(38px,5vw,64px);line-height:1.08;margin:22px 0 18px;letter-spacing:-1.8px}.hero h1 em{font-style:normal;color:var(--gold)}.hero p{font-size:17px;line-height:1.75;color:#e5f2ff;max-width:550px}.cta{display:inline-block;margin-top:20px;padding:15px 24px;border-radius:30px;background:linear-gradient(100deg,#f4a82d,#ffcf50);color:#20245b;font-weight:800;box-shadow:0 12px 30px #05184c55}
+.scene{height:390px;position:relative;border-radius:28px;overflow:hidden;background:linear-gradient(180deg,#70c9f0 0%,#d6f2f8 54%,#168db4 55%,#075c8b 100%);box-shadow:0 25px 60px #06134477;border:1px solid #ffffff55}.sun{position:absolute;width:90px;height:90px;border-radius:50%;background:#fff2ba;right:18%;top:12%;box-shadow:0 0 55px #fff8b7}.cloud{position:absolute;width:160px;height:42px;border-radius:40px;background:#ffffffbd;top:20%;left:10%;filter:blur(1px)}.cloud:before,.cloud:after{content:"";position:absolute;background:inherit;border-radius:50%;width:65px;height:65px;top:-25px;left:24px}.cloud:after{left:75px;top:-17px;width:50px;height:50px}.bank{position:absolute;left:-10%;right:-10%;height:120px;bottom:40%;border-radius:50% 50% 0 0;background:linear-gradient(90deg,#1e744f,#45965b,#145b49)}.river{position:absolute;bottom:0;left:0;right:0;height:47%;background:linear-gradient(170deg,#27b6d2,#0875a6 65%,#034c7a)}.river:after{content:"";position:absolute;inset:20px 0;background:repeating-linear-gradient(175deg,transparent 0 18px,#b7f4ff45 19px 21px,transparent 22px 38px)}.bridge{position:absolute;bottom:43%;left:0;width:60%;height:58px;border-top:9px solid #e4e8e8;border-bottom:4px solid #d2d9dc;transform:skewY(-2deg)}.bridge:after{content:"";position:absolute;left:5%;right:5%;top:7px;height:45px;background:repeating-linear-gradient(90deg,transparent 0 50px,#dce5e9 51px 56px)}.tower{position:absolute;right:18%;bottom:38%;height:70%;width:76px;border-left:7px solid #e8edf2;border-right:7px solid #e8edf2;background:repeating-linear-gradient(155deg,transparent 0 25px,#dce7ef 26px 30px,transparent 31px 50px);clip-path:polygon(42% 0,58% 0,100% 100%,0 100%)}.tower:before{content:"";position:absolute;left:50%;top:0;height:100%;border-left:4px solid #dce7ef}.dish{position:absolute;right:13%;bottom:72%;width:42px;height:14px;border:4px solid white;border-radius:50%;transform:rotate(-28deg)}.boat{position:absolute;z-index:4;left:19%;bottom:15%;width:190px;height:48px;background:#6c3825;clip-path:polygon(0 0,100% 0,84% 85%,18% 85%);border-bottom:8px solid #40291f}.boat:before{content:"";position:absolute;left:25px;top:-30px;width:120px;height:34px;background:#e9e9e2;border-radius:60% 60% 0 0;border-top:7px solid #d84d38}.signal{position:absolute;right:2%;top:8%;width:190px;height:170px;border:3px solid #a8f5ff;border-color:#a8f5ff transparent transparent;border-radius:50%;transform:rotate(22deg);filter:drop-shadow(0 0 9px #b8fbff)}.coverage{position:absolute;right:22px;top:22px;width:220px;background:#fff;color:#263064;border-radius:18px;padding:18px;box-shadow:0 15px 35px #07154866}.coverage h3{margin:0 0 10px;color:#5134ad;font-size:15px}.coverage strong{font-size:22px}.coverage p{font-size:12px;line-height:1.6;color:#5c6481;margin:8px 0}.coverage .check{color:#159c6b;font-weight:800}
+.features{position:relative;margin:-35px auto 0;z-index:3;background:white;border-radius:20px;box-shadow:0 15px 40px #19245b18;display:grid;grid-template-columns:repeat(4,1fr);padding:22px 14px;max-width:1150px}.feature{text-align:center;padding:8px 15px;border-right:1px solid #e8eaf4}.feature:last-child{border:0}.feature b{display:block;color:#25327f;font-size:15px}.feature span{font-size:12px;color:var(--muted)}
+.section{padding:75px 0}.section.soft{background:var(--soft)}.heading{text-align:center;margin:0 auto 35px;max-width:680px}.heading small{color:#7548c4;font-weight:800;letter-spacing:2px;text-transform:uppercase}.heading h2{font-size:36px;color:#202b70;margin:8px 0}.heading p{color:var(--muted);margin:0}.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.service{padding:26px 22px;background:white;border:1px solid #e8eaf5;border-radius:18px;box-shadow:0 8px 24px #15205a09}.service .ico{font-size:28px}.service h3{color:#26327d;margin:12px 0 5px}.service p{font-size:13px;color:var(--muted);line-height:1.65}.coverage-strip{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.coverage-strip h2{font-size:34px;color:#25317b}.coverage-strip p{color:var(--muted);line-height:1.8}.area-card{background:linear-gradient(130deg,#33258c,#6a43c6);color:white;border-radius:24px;padding:30px}.area-card h3{margin:0 0 10px}.area-card p{color:#eee9ff}.area-card .locations{display:flex;flex-wrap:wrap;gap:9px}.locations span{background:#ffffff20;border:1px solid #ffffff50;border-radius:25px;padding:8px 12px;font-size:12px}
+footer{background:#121842;color:#e9ebff;padding:45px 0 25px}footer .foot{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}footer p{color:#bdc5e9;font-size:13px}footer .copy{border-top:1px solid #ffffff22;margin-top:25px;padding-top:18px;font-size:12px;color:#aab4df}
+@media(max-width:1000px){.links{gap:14px}.brand img{width:180px}.actions .pill{display:none}.hero-grid{grid-template-columns:1fr 1fr}.coverage{width:190px}.service-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.topbar .wrap{justify-content:center;padding:8px 20px}.nav .wrap{min-height:72px}.brand img{width:170px}.hamb{display:block;margin-left:auto}.links{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;padding:18px 24px 24px;box-shadow:0 15px 20px #11194a18;flex-direction:column;align-items:stretch}.links.open{display:flex}.links a:first-child{display:inline-block;align-self:flex-start}.actions{margin-left:0}.hero-grid{grid-template-columns:1fr;padding:55px 0 80px}.hero h1{font-size:42px}.scene{height:310px}.coverage{width:165px;right:12px;top:12px;padding:12px}.coverage strong{font-size:18px}.features{margin:0 14px;grid-template-columns:repeat(2,1fr);padding:12px}.feature{border-right:0;border-bottom:1px solid #e8eaf4}.feature:nth-child(odd){border-right:1px solid #e8eaf4}.feature:nth-child(n+3){border-bottom:0}.coverage-strip{grid-template-columns:1fr}.section{padding:55px 0}.heading h2,.coverage-strip h2{font-size:29px}}
+@media(max-width:430px){.service-grid{grid-template-columns:1fr}.scene{height:270px}.coverage{width:148px}.coverage p{font-size:10px}.hero h1{font-size:36px}.hero p{font-size:15px}.topbar{font-size:10px}}
+</style>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <a href="index.html" class="logo">
-                <img src="images/logo.webp" alt="MTB Broadband Logo" style="height: 90px; width: auto;">
-            </a>
-            <ul class="nav-links">
-                <li><a href="#" class="active" data-i18n="navHome">Home</a></li>
-                <li><a href="services.html" data-i18n="navServices">Services</a></li>
-                <li><a href="packages.html" data-i18n="navPackages">Packages</a></li>
-                <li><a href="sme.html" data-i18n="navSME">SME</a></li>
-                <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
-            </ul>
-            <a href="contact.html" class="btn-selfcare" data-i18n="contactUs">Self Care</a>
-            <button class="lang-toggle" id="langToggle" aria-label="Toggle language">EN/BN</button>
-            <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <header class="hero">
-        <div class="container">
-            <div class="hero-grid">
-                <div class="hero-text">
-                    <div class="badge"><span class="star-box">⭐</span> Best near you</div>
-                    <h1 data-i18n="heroTitle">Fast and Stable Broadband</h1>
-                    <p class="lead" data-i18n="heroDesc">Easy setup, machine-like support, and wide coverage everywhere. Enjoy fast and stable broadband.</p>
-                    <a href="packages.html" class="btn-secondary" data-i18n="heroViewPackages">View Packages</a>
-                </div>
-                <div class="hero-art">
-                    <svg width="600" height="420" viewBox="0 0 600 420" fill="none">
-                        <rect width="600" height="420" fill="#f58320"/>
-                        <path d="M600 0L200 420H600Z" fill="#4f46e5"/>
-                        <path d="M600 0C450 50,380 180,350 420H600V0Z" fill="#fff" opacity="0.95"/>
-                        <circle cx="400" cy="180" r="60" fill="#4f46e5" opacity="0.85"/>
-                        <text x="400" y="200" text-anchor="middle" fill="#fff" font-size="28" font-weight="bold" font-family="Inter">MTB</text>
-                        <text x="400" y="230" text-anchor="middle" fill="#f58220" font-size="16" font-weight="bold" font-family="Inter">Broadband</text>
-                        <path d="M50 350 Q150 280, 300 350 T550 350" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
-                    </svg>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!-- Service overview on homepage -->
-    <section class="section soft">
-        <div class="container">
-            <div class="section-head">
-                <span class="kicker">Services</span>
-                <h2 data-i18n="servicesTitle">Our Services</h2>
-                <p data-i18n="servicesDesc">Complete internet solutions</p>
-            </div>
-            <div class="cards">
-                <div class="card">
-                    <div class="icon">📡</div>
-                    <h3 data-i18n="svcFTTH">FTTH Fiber</h3>
-                    <p data-i18n="svcFTTHDesc">Fiber internet directly to your home via optical fiber line</p>
-                </div>
-                <div class="card">
-                    <div class="icon">🛡️</div>
-                    <h3 data-i18n="serviceUptime">99.9% Uptime</h3>
-                    <p data-i18n="serviceUptimeDesc">Safe and reliable connection</p>
-                </div>
-                <div class="card">
-                    <div class="icon">🎯</div>
-                    <h3 data-i18n="serviceSupport">24/7 Support</h3>
-                    <p data-i18n="serviceSupportDesc">24/7 support in Bengali and English</p>
-                </div>
-                <div class="card">
-                    <div class="icon">🚀</div>
-                    <h3 data-i18n="serviceSpeeds">High Speed</h3>
-                    <p data-i18n="serviceSpeedsDesc">Speed from 10 Mbps to 1 Gigabit</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Packages preview -->
-    <section class="section">
-        <div class="container">
-            <div class="section-head">
-                <span class="kicker">Packages</span>
-                <h2 data-i18n="packagesTitle">Internet Packages</h2>
-                <p data-i18n="packagesDesc">Choose the right package for you</p>
-            </div>
-            <div class="pkg-grid">
-                <div class="pkg">
-                    <h3 data-i18n="pkgBasic">Basic</h3>
-                    <div class="speed">10<span>Mbps</span></div>
-                    <div class="price">৳ 799<span>/month</span></div>
-                    <ul>
-                        <li data-i18n="feature10Mbps">10 Mbps speed</li>
-                        <li data-i18n="featureUnlimited">Unlimited data</li>
-                        <li data-i18n="featureFreeModem">Free modem</li>
-                        <li data-i18n="featureSupport">24/7 support</li>
-                    </ul>
-                    <a href="packages.html" class="btn-blue" data-i18n="packageSelect">Choose</a>
-                </div>
-                <div class="pkg popular">
-                    <div class="pop-tag">Popular</div>
-                    <h3 data-i18n="pkgStandard">Standard</h3>
-                    <div class="speed">50<span>Mbps</span></div>
-                    <div class="price">৳ 1,499<span>/month</span></div>
-                    <ul>
-                        <li data-i18n="featureUnlimited2">Unlimited data</li>
-                        <li data-i18n="featureFiber2">Fiber connection</li>
-                        <li data-i18n="featureWiFi">WiFi router included</li>
-                        <li data-i18n="featurePriority">Priority support</li>
-                    </ul>
-                    <a href="packages.html" class="btn-blue" data-i18n="packageSelect">Choose</a>
-                </div>
-                <div class="pkg">
-                    <h3 data-i18n="pkgPremium">Premium</h3>
-                    <div class="speed">100<span>Mbps</span></div>
-                    <div class="price">৳ 2,499<span>/month</span></div>
-                    <ul>
-                        <li data-i18n="featureUnlimited3">Unlimited data</li>
-                        <li data-i18n="featureGaming">Gaming optimized</li>
-                        <li data-i18n="featureDedicated">Dedicated IP</li>
-                        <li data-i18n="featureInstallation">Free installation</li>
-                    </ul>
-                    <a href="packages.html" class="btn-orange" data-i18n="packageSelect">Choose</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About -->
-    <section class="section soft">
-        <div class="container">
-            <div class="about-grid">
-                <div class="about-text">
-                    <span class="kicker" style="color:var(--orange);font-weight:800;font-size:13px;letter-spacing:2px;text-transform:uppercase">About Us</span>
-                    <h2 data-i18n="aboutTitle">Serving since 2006</h2>
-                    <p data-i18n="aboutDesc">MTB Broadband is Bangladesh's leading internet service provider. Our mission is to bring affordable, fast and stable internet to every Bangladeshi household.</p>
-                    <p data-i18n="aboutMission">Our 50+ professional technical team in Bangladesh is committed to solving your internet problems.</p>
-                    <div class="mini-stats">
-                        <div class="box"><div class="n" data-i18n="statCustomers">450+</div><div class="l" data-i18n="statBusiness">business customers</div></div>
-                        <div class="box"><div class="n" data-i18n="statYears">10+</div><div class="l" data-i18n="statYears">years of experience</div></div>
-                        <div class="box"><div class="n" data-i18n="stat999">99.9%</div><div class="l" data-i18n="statUptime">uptime guarantee</div></div>
-                    </div>
-                </div>
-                <div class="about-art">
-                    <svg width="500" height="350" viewBox="0 0 500 350" fill="none">
-                        <rect width="500" height="350" rx="15" fill="#4f46e5"/>
-                        <circle cx="250" cy="150" r="100" fill="#f58220"/>
-                        <line x1="150" y1="50" x2="350" y2="250" stroke="#fff" stroke-width="3"/>
-                        <line x1="150" y1="250" x2="350" y2="50" stroke="#ffffff" stroke-width="3"/>
-                        <text x="250" y="165" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">MTB</text>
-                    </svg>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Coverage -->
-    <section class="section">
-        <div class="container">
-            <div class="section-head">
-                <span class="kicker">Coverage Area</span>
-                <h2 data-i18n="coverageTitle">Coverage Area</h2>
-                <p data-i18n="coverageDesc">Wide coverage across Bangladesh</p>
-            </div>
-            <div class="districts">
-                <span class="on">Barguna</span>
-                <span class="on">Barisal</span>
-                <span class="on">Bhola</span>
-                <span class="on">Jhalokati</span>
-                <span class="on">Patuakhali</span>
-                <span class="on">Pirojpur</span>
-                <span class="soon">Dhaka - Coming soon</span>
-                <span class="soon">Chittagong - Coming soon</span>
-                <span class="soon">Khulna - Coming soon</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials -->
-    <section class="section soft">
-        <div class="container">
-            <div class="section-head">
-                <span class="kicker">Testimonials</span>
-                <h2 data-i18n="testimonialsTitle">What our customers say</p>
-                <p data-i18n="testimonialsDesc">Our customers say</p>
-            </div>
-            <div class="t-grid">
-                <div class="t-card">
-                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
-                    <p data-i18n="testimonial1">"MTB Broadband completely changed my internet experience. Amazing speed and very helpful support team."</p>
-                    <div class="client-info">
-                        <div class="client-name" data-i18n="clientAmin">Amin Hasan</div>
-                        <div class="client-role" data-i18n="clientBusiness">Businessman</div>
-                    </div>
-                </div>
-                <div class="t-card">
-                    <div class="stars">★★★★★</div>
-                    <p data-i18n="testimonial2">"24/7 support is amazing. Got good speed even in the village. Highly recommend MTB Broadband."</p>
-                    <div class="who">
-                        <div class="avatar">R</div>
-                        <div><b>Rab Nahi</b><small>Student</small></div>
-                    </div>
-                </div>
-                <div class="t-card">
-                    <div class="stars">★★★★★</div>
-                    <p data-i18n="testimonial3">"Installation process was easy. 100 Mbps speed works perfectly at the factory."</p>
-                    <div class="who">
-                        <div class="avatar">M</div>
-                        <div><b>Mahmood Islam</b><small>Factory Manager</small></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-grid">
-                <div>
-                    <a href="index.html" class="logo">
-                        <img src="images/logo.jpg" alt="MTB Broadband Logo" style="height: 80px; width: auto; border-radius: 8px;">
-                    </a>
-                    <p style="margin-top:16px" data-i18n="footerDesc">Serving since 2006 as Bangladesh's leading broadband service provider. Fast, reliable, affordable internet solutions for homes and businesses.</p>
-                    <div class="socials"><a href="#">f</a><a href="#">in</a><a href="#">▶</a><a href="#">✕</a></div>
-                </div>
-                <div>
-                    <h4 data-i18n="footerLinks">Quick Links</h4>
-                    <ul>
-                        <li><a href="index.html" data-i18n="footerHome">Home</a></li>
-                        <li><a href="services.html" data-i18n="footerServices">Services</a></li>
-                        <li><a href="packages.html" data-i18n="footerPackages">Packages</a></li>
-                        <li><a href="sme.html" data-i18n="footerSME">SME</a></li>
-                        <li><a href="contact.html" data-i18n="footerContact">Contact</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 data-i18n="footerInfo">Contact Info</h4>
-                    <p data-i18n="footerPhone">Phone: +880 1712 345678</p>
-                    <p data-i18n="footerEmail">Email: sales@mtbbroadband.com</p>
-                    <p data-i18n="footerAddress">Dhaka, Bangladesh</p>
-                </div>
-            </div>
-            <div class="footer-bottom" data-i18n="footerCopyright">&copy; 2026 MTB Broadband. All rights reserved.</div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
-</html>
+<div class="topbar"><div class="wrap"><span>☎ 09697396179 &nbsp; | &nbsp; 01716606179 &nbsp; · &nbsp; ✉ info@mtb-broadband.net</span><span>Connecting Mehendigong to a Smarter Digital Future...</span></div></div>
+<nav class="nav"><div class="wrap">
+<a class="brand" href="index.html"><img src="images/logo.webp" alt="MTB Broadband"></a>
+<button class="hamb" id="hamb" aria-label="Open menu">☰</button>
+<div class="links" id="links"><a href="index.html">Home</a><a href="services.html">Services</a><a href="packages.html">Packages</a><a href="sme.html">SME</a><a href="#coverage">Coverage</a><a href="#about">About Us</a><a href="contact.html">Contact</a></div>
+<div class="actions"><a class="pill" href="contact.html">Customer Self-Care</a><a class="pill alt" href="contact.html">Corporate Login</a><button class="lang" id="lang">EN / BN</button></div>
+</div></nav>
+<header class="hero"><div class="wrap hero-grid">
+<div><span class="eyebrow" data-en="MEHENDIGONG • LOCAL ISP" data-bn="মেহেন্দিগঞ্জ • স্থানীয় আইএসপি">MEHENDIGONG • LOCAL ISP</span>
+<h1 data-en="High Speed Internet<br>for a <em>Better Tomorrow</em>" data-bn="দ্রুতগতির ইন্টারনেট<br><em>উন্নত আগামীর জন্য</em>">High Speed Internet<br>for a <em>Better Tomorrow</em></h1>
+<p data-en="MTB Broadband brings reliable, affordable and high-speed internet connectivity to homes and businesses across Mehendigong." data-bn="MTB Broadband মেহেন্দিগঞ্জের বাসা ও ব্যবসা প্রতিষ্ঠানে নির্ভরযোগ্য, সাশ্রয়ী ও দ্রুতগতির ইন্টারনেট পৌঁছে দেয়।">MTB Broadband brings reliable, affordable and high-speed internet connectivity to homes and businesses across Mehendigong.</p>
+<a class="cta" href="packages.html" data-en="Explore Our Packages →" data-bn="আমাদের প্যাকেজ দেখুন →">Explore Our Packages →</a></div>
+<div class="scene" aria-label="River, boat, bridge and telecom tower illustration"><div class="sun"></div><div class="cloud"></div><div class="signal"></div><div class="bridge"></div><div class="bank"></div><div class="tower"></div><div class="dish"></div><div class="river"></div><div class="boat"></div><div class="coverage"><h3>⌖ Our Coverage Area</h3><strong>Mehendigong<br>Upazila</strong><p><span class="check">✓</span> Mehendigong Sadar Union<br><span class="check">✓</span> Step by Step<br><span class="check">✓</span> All over Upazila & Thana</p></div></div>
+</div></header>
+<div class="wrap features"><div class="feature"><b>⚡ High Speed Internet</b><span>Fast connectivity</span></div><div class="feature"><b>🛡 Stable Connection</b><span>Reliable service</span></div><div class="feature"><b>☎ 24/7 Support</b><span>Here when you need us</span></div><div class="feature"><b>🤝 Trusted Service</b><span>Local support team</span></div></div>
+<section class="section soft" id="about"><div class="wrap"><div class="heading"><small>Why MTB Broadband</small><h2 data-en="Connecting Mehendigong" data-bn="সংযুক্ত মেহেন্দিগঞ্জ">Connecting Mehendigong</h2><p data-en="Modern connectivity with local care and dependable support." data-bn="স্থানীয় যত্ন ও নির্ভরযোগ্য সহায়তায় আধুনিক ইন্টারনেট সংযোগ।">Modern connectivity with local care and dependable support.</p></div>
+<div class="service-grid"><article class="service"><div class="ico">⌂</div><h3>Home Internet</h3><p>Fast and stable internet for everyday home use, learning and entertainment.</p></article><article class="service"><div class="ico">▦</div><h3>Business Internet</h3><p>Dependable connectivity to keep your business and team connected.</p></article><article class="service"><div class="ico">☁</div><h3>SME Solutions</h3><p>Flexible connectivity solutions for shops, offices and growing businesses.</p></article><article class="service"><div class="ico">⌘</div><h3>Corporate Connectivity</h3><p>Professional connectivity support for corporate requirements.</p></article></div></div></section>
+<section class="section" id="coverage"><div class="wrap coverage-strip"><div><small style="color:#7548c4;font-weight:800;letter-spacing:2px">LOCAL COVERAGE</small><h2>Mehendigong, Connected.</h2><p>Our coverage is focused on Mehendigong Pourashava and nearby communities, with expansion step by step across the upazila. Contact our team to confirm service availability at your address.</p><a class="cta" href="contact.html">Check Availability →</a></div><div class="area-card"><h3>⌖ Our Coverage Area</h3><p>Serving Mehendigong and expanding our network for a more connected community.</p><div class="locations"><span>Mehendigong Sadar</span><span>Pourashava</span><span>Nearby Unions</span><span>Upazila Expansion</span></div></div></div></section>
+<footer><div class="wrap"><div class="foot"><div><strong style="font-size:22px">MTB BROADBAND</strong><p>Fast • Reliable • Connected</p></div><div><strong>Contact</strong><p>09697396179 | 01716606179<br>info@mtb-broadband.net</p></div><div><strong>Explore</strong><p><a href="services.html">Services</a> · <a href="packages.html">Packages</a> · <a href="contact.html">Contact</a></p></div></div><div class="copy">© 2026 MTB Broadband. All rights reserved.</div></div></footer>
+<script>
+const menu=document.getElementById('links');document.getElementById('hamb').addEventListener('click',()=>menu.classList.toggle('open'));
+let lang='en';document.getElementById('lang').addEventListener('click',()=>{lang=lang==='en'?'bn':'en';document.getElementById('lang').textContent=lang==='en'?'EN / BN':'BN / EN';document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=el.getAttribute('data-'+lang)});document.documentElement.lang=lang;});
+</script>
+</body></html>
